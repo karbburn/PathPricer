@@ -769,6 +769,9 @@ export const TICKER_DATABASE: TickerEntry[] = [
 
   // Newly added from Wikipedia/CoinGecko
   { ticker: "OKTA", name: "Okta, Inc.", market: "US" },
+
+  // Newly added from Wikipedia/CoinGecko
+  { ticker: "XAUT", name: "Tether Gold", market: "CRYPTO" },
 ];
 
 /**
