@@ -776,6 +776,9 @@ export const TICKER_DATABASE: TickerEntry[] = [
   // Newly added from Wikipedia/CoinGecko
   { ticker: "RKT", name: "Rocket Companies", market: "US" },
   { ticker: "SN", name: "SharkNinja", market: "US" },
+
+  // Newly added from Wikipedia/CoinGecko
+  { ticker: "RLUSD", name: "Ripple USD", market: "CRYPTO" },
 ];
 
 /**
